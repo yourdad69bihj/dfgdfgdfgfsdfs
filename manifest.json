@@ -1,0 +1,17 @@
+{
+  "name": "JS CAR FINDER PRO",
+  "short_name": "CarFinder",
+  "description": "Premium Local Car Tracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00ff88",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/nolan/512/car.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
